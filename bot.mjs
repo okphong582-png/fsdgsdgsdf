@@ -62,6 +62,7 @@ async function onMessage(m) {
   if (!files.length && !prompt) return;
   const body = prompt || 'Đọc file mình vừa gửi, phân tích rồi tóm tắt giúp.';
 
+  console.log(`[tin] chat ${tgChat}${files.length ? ' +file' : ''}: ${body.slice(0, 50).replace(/\n/g, ' ')}`);
   const { position } = dispatcher.submit(tgChat, { tgChat, text: body, files });
   if (position >= CONCURRENCY) await tg.send(tgChat, `⏳ Đang đông, tới lượt mình trả lời ngay (khoảng vị trí ${position}).`).catch(() => {});
 }
