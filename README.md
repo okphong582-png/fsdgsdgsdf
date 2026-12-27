@@ -21,6 +21,8 @@ cp .env.example .env     # rồi mở .env, dán TELEGRAM_BOT_TOKEN
 npm start
 ```
 
+**Trên Windows:** bấm đúp `Chay-Mizze.bat` — lần đầu nó tự cài thư viện rồi chạy. Cửa sổ đó mở thì bot còn chạy; đóng lại là bot tắt. Đừng chạy hai bản cùng lúc (Telegram chỉ cho một bản nhận tin).
+
 Token bot lấy ở [@BotFather](https://t.me/BotFather). **Không** đưa token vào code hay commit — chỉ để trong `.env` (đã bị `.gitignore` bỏ qua) hoặc GitHub Secrets.
 
 Không cần key OpenRouter: thiếu key thì bot chỉ dùng Kilo + OVHcloud miễn phí. Có key thì thêm nguồn và tăng độ ổn định.
