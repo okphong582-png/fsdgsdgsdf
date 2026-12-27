@@ -1,0 +1,14 @@
+# Chạy bot 24/24 trên Render (https://render.com) — gói miễn phí có worker nền.
+# Vào Render → New → Blueprint → trỏ vào repo này. Rồi thêm biến TELEGRAM_BOT_TOKEN trong phần Environment.
+services:
+  - type: worker
+    name: mizze-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node bot.mjs
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false   # tự nhập trong bảng điều khiển, không ghi vào repo
+      - key: MIZZE_CONCURRENCY
+        value: "10"

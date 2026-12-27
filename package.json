@@ -1,0 +1,17 @@
+{
+  "name": "mizze-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot Telegram chat với AI: nhiều nguồn free, sandbox chạy code, nhận/gửi file, chịu tải nhiều người.",
+  "scripts": {
+    "start": "node bot.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "pyodide": "^314.0.8"
+  }
+}
